@@ -1,8 +1,8 @@
 ticker,name,country
 AAPL,Apple Inc.,United States
 GOOGL,Alphabet Inc.,United States
-NVDA,NVIDIA Corporation,United States
 MSFT,Microsoft Corporation,United States
+NVDA,NVIDIA Corporation,United States
 AMZN,"Amazon.com, Inc.",United States
 SPCX,Space Exploration Technologies Corp.,United States
 TSLA,"Tesla, Inc.",United States
@@ -21,8 +21,8 @@ MA,Mastercard Incorporated,United States
 ASML.AS,ASML Holding N.V.,Netherlands
 ABBV,AbbVie Inc.,United States
 COST,Costco Wholesale Corporation,United States
-PLTR,Palantir Technologies Inc.,United States
 CSCO,"Cisco Systems, Inc.",United States
+PLTR,Palantir Technologies Inc.,United States
 CVX,Chevron Corporation,United States
 KO,The Coca-Cola Company,United States
 PG,The Procter & Gamble Company,United States
@@ -39,477 +39,479 @@ NOVN.SW,Novartis AG,Switzerland
 HSBA.L,HSBC Holdings plc,United Kingdom
 RTX,RTX Corporation,United States
 SHEL.L,Shell plc,United Kingdom
-MS,Morgan Stanley,United States
-OR.PA,L'Oréal S.A.,France
 CAT,Caterpillar Inc.,United States
+OR.PA,L'Oréal S.A.,France
 NESN.SW,Nestlé S.A.,Switzerland
-TXN,Texas Instruments Incorporated,United States
-AMAT,"Applied Materials, Inc.",United States
-AMGN,Amgen Inc.,United States
-TMO,Thermo Fisher Scientific Inc.,United States
+MS,Morgan Stanley,United States
 IBM,International Business Machines Corporation,United States
+AMGN,Amgen Inc.,United States
+TXN,Texas Instruments Incorporated,United States
+TMO,Thermo Fisher Scientific Inc.,United States
+AMAT,"Applied Materials, Inc.",United States
 LRCX,Lam Research Corporation,United States
-NFLX,"Netflix, Inc.",United States
-LIN,Linde plc,United Kingdom
 ANET,"Arista Networks, Inc.",United States
 WFC,Wells Fargo & Company,United States
-GS,"The Goldman Sachs Group, Inc.",United States
+LIN,Linde plc,United Kingdom
+NFLX,"Netflix, Inc.",United States
 SAP.DE,SAP SE,Germany
+GS,"The Goldman Sachs Group, Inc.",United States
 DELL,Dell Technologies Inc.,United States
 DIS,The Walt Disney Company,United States
 SIE.DE,Siemens Aktiengesellschaft,Germany
-9988.HK,Alibaba Group Holding Limited,China
 GILD,"Gilead Sciences, Inc.",United States
-GEV,GE Vernova Inc.,United States
-AXP,American Express Company,United States
+9988.HK,Alibaba Group Holding Limited,China
 MC.PA,"LVMH Moët Hennessy - Louis Vuitton, Société Européenne",France
+AXP,American Express Company,United States
+GEV,GE Vernova Inc.,United States
 ITX.MC,"Industria de Diseño Textil, S.A.",Spain
-MCD,McDonald's Corporation,United States
 VZ,Verizon Communications Inc.,United States
+MCD,McDonald's Corporation,United States
 APH,Amphenol Corporation,United States
 C,Citigroup Inc.,United States
 TTE.PA,TotalEnergies SE,France
-PEP,"PepsiCo, Inc.",United States
 KLAC,KLA Corporation,United States
 ALV.DE,Allianz SE,Germany
+PEP,"PepsiCo, Inc.",United States
 NOVO-B.CO,Novo Nordisk A/S,Denmark
-TMUS,"T-Mobile US, Inc.",United States
 BLK,"BlackRock, Inc.",United States
-ABT,Abbott Laboratories,United States
 DE,Deere & Company,United States
+TMUS,"T-Mobile US, Inc.",United States
 UNP,Union Pacific Corporation,United States
+ABT,Abbott Laboratories,United States
 QCOM,QUALCOMM Incorporated,United States
 IBE.MC,"Iberdrola, S.A.",Spain
 ADI,"Analog Devices, Inc.",United States
 SAN.MC,"Banco Santander, S.A.",Spain
-COP,ConocoPhillips,United States
 PFE,Pfizer Inc.,United States
 DHR,Danaher Corporation,United States
+COP,ConocoPhillips,United States
 SCHW,The Charles Schwab Corporation,United States
-T,AT&T Inc.,United States
 TJX,"The TJX Companies, Inc.",United States
+T,AT&T Inc.,United States
 ABI.BR,Anheuser-Busch InBev SA/NV,Belgium
 ABBN.SW,ABB Ltd,Switzerland
+ISRG,"Intuitive Surgical, Inc.",United States
 CRM,"Salesforce, Inc.",United States
 RR.L,Rolls-Royce Holdings plc,United Kingdom
-SU.PA,Schneider Electric S.E.,France
 RMS.PA,Hermès International Société en commandite par actions,France
-ISRG,"Intuitive Surgical, Inc.",United States
+SU.PA,Schneider Electric S.E.,France
+CB,Chubb Limited,Switzerland
 LMT,Lockheed Martin Corporation,United States
 ULVR.L,Unilever PLC,United Kingdom
 DTE.DE,Deutsche Telekom AG,Germany
-CB,Chubb Limited,Switzerland
 SAF.PA,Safran SA,France
-BA,The Boeing Company,United States
 MRVL,"Marvell Technology, Inc.",United States
 VRTX,Vertex Pharmaceuticals Incorporated,United States
+SPGI,S&P Global Inc.,United States
+BA,The Boeing Company,United States
 UBSG.SW,UBS Group AG,Switzerland
 AI.PA,L'Air Liquide S.A.,France
-SPGI,S&P Global Inc.,United States
 UBER,"Uber Technologies, Inc.",United States
-BATS.L,British American Tobacco p.l.c.,United Kingdom
-SPOT,Spotify Technology S.A.,Sweden
-SAN.PA,Sanofi,France
 BMY,Bristol-Myers Squibb Company,United States
-MO,"Altria Group, Inc.",United States
-BBVA.MC,"Banco Bilbao Vizcaya Argentaria, S.A.",Spain
+SPOT,Spotify Technology S.A.,Sweden
 RIO.L,Rio Tinto Group,United Kingdom
+MO,"Altria Group, Inc.",United States
+BATS.L,British American Tobacco p.l.c.,United Kingdom
+SAN.PA,Sanofi,France
+BBVA.MC,"Banco Bilbao Vizcaya Argentaria, S.A.",Spain
+ADP,"Automatic Data Processing, Inc.",United States
 APP,AppLovin Corporation,United States
 UCG.MI,UniCredit S.p.A.,Italy
-ADP,"Automatic Data Processing, Inc.",United States
 SBUX,Starbucks Corporation,United States
-PH,Parker-Hannifin Corporation,United States
 INVE-B.ST,Investor AB (publ),Sweden
 SYK,Stryker Corporation,United States
+PH,Parker-Hannifin Corporation,United States
 ENR.DE,Siemens Energy AG,Germany
 WDC,Western Digital Corporation,United States
+NEM,Newmont Corporation,United States
+SNDK,Sandisk Corporation,United States
 MDT,Medtronic plc,Ireland
 ZURN.SW,Zurich Insurance Group AG,Switzerland
 CME,CME Group Inc.,United States
 BP.L,BP p.l.c.,United Kingdom
 SO,The Southern Company,United States
-NEM,Newmont Corporation,United States
 BNP.PA,BNP Paribas SA,France
 BKNG,Booking Holdings Inc.,United States
 CVS,CVS Health Corporation,United States
-SNDK,Sandisk Corporation,United States
 MAR,"Marriott International, Inc.",United States
-ENEL.MI,Enel SpA,Italy
-ISP.MI,Intesa Sanpaolo S.p.A.,Italy
 ABNB,"Airbnb, Inc.",United States
-GSK.L,GSK plc,United Kingdom
-DUK,Duke Energy Corporation,United States
+ISP.MI,Intesa Sanpaolo S.p.A.,Italy
+ENEL.MI,Enel SpA,Italy
 REGN,"Regeneron Pharmaceuticals, Inc.",United States
-MPC,Marathon Petroleum Corporation,United States
+GSK.L,GSK plc,United Kingdom
+SNOW,Snowflake Inc.,United States
+MRNA,"Moderna, Inc.",United States
+DUK,Duke Energy Corporation,United States
+UPS,"United Parcel Service, Inc.",United States
 GD,General Dynamics Corporation,United States
 CS.PA,AXA SA,France
-UPS,"United Parcel Service, Inc.",United States
+MPC,Marathon Petroleum Corporation,United States
+MMM,3M Company,United States
+ICE,"Intercontinental Exchange, Inc.",United States
 VLO,Valero Energy Corporation,United States
 BNY,The Bank of New York Mellon Corporation,United States
-ICE,"Intercontinental Exchange, Inc.",United States
-MMM,3M Company,United States
-GLW,Corning Incorporated,United States
-PSX,Phillips 66,United States
-MRNA,"Moderna, Inc.",United States
-SNOW,Snowflake Inc.,United States
-BX,Blackstone Inc.,United States
-WM,"Waste Management, Inc.",United States
 CSX,CSX Corporation,United States
+PSX,Phillips 66,United States
+BX,Blackstone Inc.,United States
+GLW,Corning Incorporated,United States
+WM,"Waste Management, Inc.",United States
 MSI,"Motorola Solutions, Inc.",United States
 EMR,Emerson Electric Co.,United States
-WMB,"The Williams Companies, Inc.",United States
-CEG,Constellation Energy Corporation,United States
 NOW,"ServiceNow, Inc.",United States
 HWM,Howmet Aerospace Inc.,United States
+WMB,"The Williams Companies, Inc.",United States
+CTAS,Cintas Corporation,United States
 CMCSA,Comcast Corporation,United States
 USB,U.S. Bancorp,United States
-JCI,Johnson Controls International plc,Ireland
-CTAS,Cintas Corporation,United States
-SHW,The Sherwin-Williams Company,United States
+CEG,Constellation Energy Corporation,United States
 ECL,Ecolab Inc.,United States
-NOC,Northrop Grumman Corporation,United States
-MDLZ,"Mondelez International, Inc.",United States
+SHW,The Sherwin-Williams Company,United States
 ADBE,Adobe Inc.,United States
+JCI,Johnson Controls International plc,Ireland
 CABK.MC,"CaixaBank, S.A.",Spain
 PNC,"The PNC Financial Services Group, Inc.",United States
-INGA.AS,ING Groep N.V.,Netherlands
-EL.PA,EssilorLuxottica Société anonyme,France
-CDI.PA,Christian Dior SE,France
-ELV,"Elevance Health, Inc.",United States
 MCO,Moody's Corporation,United States
-NG.L,National Grid plc,United Kingdom
+CDI.PA,Christian Dior SE,France
+EL.PA,EssilorLuxottica Société anonyme,France
+MDLZ,"Mondelez International, Inc.",United States
+ELV,"Elevance Health, Inc.",United States
+INGA.AS,ING Groep N.V.,Netherlands
+NOC,Northrop Grumman Corporation,United States
 TRV,"The Travelers Companies, Inc.",United States
-HLT,Hilton Worldwide Holdings Inc.,United States
+NG.L,National Grid plc,United Kingdom
 ITW,Illinois Tool Works Inc.,United States
+HLT,Hilton Worldwide Holdings Inc.,United States
 CDNS,"Cadence Design Systems, Inc.",United States
-SNPS,"Synopsys, Inc.",United States
 TGT,Target Corporation,United States
+SNPS,"Synopsys, Inc.",United States
 CL,Colgate-Palmolive Company,United States
 BA.L,BAE Systems plc,United Kingdom
-EOG,"EOG Resources, Inc.",United States
 MUV2.DE,Münchener Rückversicherungs-Gesellschaft Aktiengesellschaft in München,Germany
-ENI.MI,Eni S.p.A.,Italy
+EOG,"EOG Resources, Inc.",United States
+FCX,Freeport-McMoRan Inc.,United States
 NSC,Norfolk Southern Corporation,United States
+INTU,Intuit Inc.,United States
+ENI.MI,Eni S.p.A.,Italy
 FDX,FedEx Corporation,United States
 HON,Honeywell International Inc.,United States
-VRT,Vertiv Holdings Co,United States
 MELI,"MercadoLibre, Inc.",Uruguay
-FCX,Freeport-McMoRan Inc.,United States
+VRT,Vertiv Holdings Co,United States
 KMI,"Kinder Morgan, Inc.",United States
-AJG,Arthur J. Gallagher & Co.,United States
-ENGI.PA,Engie SA,France
-DHL.DE,DHL AG,Germany
-G.MI,Assicurazioni Generali S.p.A.,Italy
-APD,"Air Products and Chemicals, Inc.",United States
-CI,The Cigna Group,United States
 REL.L,RELX PLC,United Kingdom
-BARC.L,Barclays PLC,United Kingdom
-INTU,Intuit Inc.,United States
-URI,"United Rentals, Inc.",United States
+AJG,Arthur J. Gallagher & Co.,United States
+CI,The Cigna Group,United States
+DHL.DE,DHL AG,Germany
+ENGI.PA,Engie SA,France
+G.MI,Assicurazioni Generali S.p.A.,Italy
 RACE.MI,Ferrari N.V.,Italy
+APD,"Air Products and Chemicals, Inc.",United States
+BARC.L,Barclays PLC,United Kingdom
+GM,General Motors Company,United States
 AEP,"American Electric Power Company, Inc.",United States
 DG.PA,Vinci SA,France
+URI,"United Rentals, Inc.",United States
 LLOY.L,Lloyds Banking Group plc,United Kingdom
-NXPI,NXP Semiconductors N.V.,Netherlands
-GM,General Motors Company,United States
 PRX.AS,Prosus N.V.,Netherlands
-DDOG,"Datadog, Inc.",United States
+NXPI,NXP Semiconductors N.V.,Netherlands
 KMB,Kimberly-Clark Corporation,United States
-ROST,"Ross Stores, Inc.",United States
-ALL,The Allstate Corporation,United States
+DDOG,"Datadog, Inc.",United States
 IFX.DE,Infineon Technologies AG,Germany
-LSEG.L,London Stock Exchange Group plc,United Kingdom
+ROST,"Ross Stores, Inc.",United States
 BSX,Boston Scientific Corporation,United States
+LSEG.L,London Stock Exchange Group plc,United Kingdom
+ALL,The Allstate Corporation,United States
 BE,Bloom Energy Corporation,United States
+WPM.TO,Wheaton Precious Metals Corp.,Canada
+MET,"MetLife, Inc.",United States
+EW,Edwards Lifesciences Corporation,United States
 NDAQ,"Nasdaq, Inc.",United States
 FAST,Fastenal Company,United States
-MET,"MetLife, Inc.",United States
+ABX.TO,Barrick Mining Corporation,Canada
+DB1.DE,Deutsche Börse AG,Germany
+HPE,Hewlett Packard Enterprise Company,United States
 CMI,Cummins Inc.,United States
 D,"Dominion Energy, Inc.",United States
-HPE,Hewlett Packard Enterprise Company,United States
-DB1.DE,Deutsche Börse AG,Germany
-EW,Edwards Lifesciences Corporation,United States
 DBK.DE,Deutsche Bank Aktiengesellschaft,Germany
-WPM.TO,Wheaton Precious Metals Corp.,Canada
-NWG.L,NatWest Group plc,United Kingdom
 PCAR,PACCAR Inc,United States
-NDA-FI.HE,Nordea Bank Abp,Finland
-ABX.TO,Barrick Mining Corporation,Canada
-DGE.L,Diageo plc,United Kingdom
-BAYN.DE,Bayer Aktiengesellschaft,Germany
+NWG.L,NatWest Group plc,United Kingdom
 BDX,"Becton, Dickinson and Company",United States
+NDA-FI.HE,Nordea Bank Abp,Finland
+BAYN.DE,Bayer Aktiengesellschaft,Germany
+DGE.L,Diageo plc,United Kingdom
 IDXX,"IDEXX Laboratories, Inc.",United States
 STAN.L,Standard Chartered PLC,United Kingdom
+TFC,Truist Financial Corporation,United States
 AME,"AMETEK, Inc.",United States
 DAL,"Delta Air Lines, Inc.",United States
-TFC,Truist Financial Corporation,United States
-HONA,Honeywell Aerospace Inc.,United States
-OXY,Occidental Petroleum Corporation,United States
 EOAN.DE,E.ON SE,Germany
-SRE,Sempra,United States
-NKE,"NIKE, Inc.",United States
-XEL,Xcel Energy Inc.,United States
+OXY,Occidental Petroleum Corporation,United States
 SHL.DE,Siemens Healthineers AG,Germany
-GLE.PA,Société Générale Société anonyme,France
+HONA,Honeywell Aerospace Inc.,United States
+SRE,Sempra,United States
 HEIA.AS,Heineken N.V.,Netherlands
 LITE,Lumentum Holdings Inc.,United States
-ACA.PA,Crédit Agricole S.A.,France
-RWE.DE,RWE Aktiengesellschaft,Germany
-LHX,"L3Harris Technologies, Inc.",United States
-HEI,HEICO Corporation,United States
+NKE,"NIKE, Inc.",United States
+GLE.PA,Société Générale Société anonyme,France
+XEL,Xcel Energy Inc.,United States
 DSV.CO,DSV A/S,Denmark
+ACA.PA,Crédit Agricole S.A.,France
+HEI,HEICO Corporation,United States
+RWE.DE,RWE Aktiengesellschaft,Germany
 FANG,"Diamondback Energy, Inc.",United States
-WAB,Westinghouse Air Brake Technologies Corporation,United States
-FERG,Ferguson Enterprises Inc.,United States
-HOLN.SW,Holcim AG,Switzerland
-COHR,Coherent Corp.,United States
-KEYS,"Keysight Technologies, Inc.",United States
 ADSK,"Autodesk, Inc.",United States
-BAS.DE,BASF SE,Germany
+FERG,Ferguson Enterprises Inc.,United States
+LHX,"L3Harris Technologies, Inc.",United States
+HOLN.SW,Holcim AG,Switzerland
+WAB,Westinghouse Air Brake Technologies Corporation,United States
+KEYS,"Keysight Technologies, Inc.",United States
+AAL.L,Anglo American plc,United Kingdom
+COHR,Coherent Corp.,United States
 CMG,"Chipotle Mexican Grill, Inc.",United States
 ELE.MC,"Endesa, S.A.",Spain
 ZS,"Zscaler, Inc.",United States
-AAL.L,Anglo American plc,United Kingdom
 BN.PA,Danone S.A.,France
 PYPL,"PayPal Holdings, Inc.",United States
+BAS.DE,BASF SE,Germany
 EXC,Exelon Corporation,United States
-RKT.L,Reckitt Benckiser Group plc,United Kingdom
-EBAY,eBay Inc.,United States
-XYZ,"Block, Inc.",United States
 MSCI,MSCI Inc.,United States
+EBAY,eBay Inc.,United States
+RKT.L,Reckitt Benckiser Group plc,United Kingdom
+F,Ford Motor Company,United States
+XYZ,"Block, Inc.",United States
 YUM,"Yum! Brands, Inc.",United States
+MT,ArcelorMittal S.A.,Luxembourg
 CARR,Carrier Global Corporation,United States
 EBS.VI,Erste Group Bank AG,Austria
-MT,ArcelorMittal S.A.,Luxembourg
-F,Ford Motor Company,United States
-ED,"Consolidated Edison, Inc.",United States
-BIIB,Biogen Inc.,United States
 LYV,"Live Nation Entertainment, Inc.",United States
-P911.DE,Dr. Ing. h.c. F. Porsche AG,Germany
-TSCO.L,Tesco PLC,United Kingdom
+ED,"Consolidated Edison, Inc.",United States
 NOKIA.HE,Nokia Oyj,Finland
-VST,Vistra Corp.,United States
+P911.DE,Dr. Ing. h.c. F. Porsche AG,Germany
+BIIB,Biogen Inc.,United States
 ROK,"Rockwell Automation, Inc.",United States
+TSCO.L,Tesco PLC,United Kingdom
 MAERSK-B.CO,A.P. Møller - Mærsk A/S,Denmark
 SSE.L,SSE plc,United Kingdom
+VEEV,Veeva Systems Inc.,United States
+VST,Vistra Corp.,United States
+IQV,IQVIA Holdings Inc.,United States
 ORA.PA,Orange S.A.,France
 TTWO,"Take-Two Interactive Software, Inc.",United States
-IQV,IQVIA Holdings Inc.,United States
-HLN.L,Haleon plc,United Kingdom
-PAYX,"Paychex, Inc.",United States
 EL,The Estée Lauder Companies Inc.,United States
-PRU,"Prudential Financial, Inc.",United States
-KR,The Kroger Co.,United States
+HLN.L,Haleon plc,United Kingdom
 WDAY,"Workday, Inc.",United States
-RVMD,"Revolution Medicines, Inc.",United States
+PAYX,"Paychex, Inc.",United States
+KR,The Kroger Co.,United States
+PRU,"Prudential Financial, Inc.",United States
 RHM.DE,Rheinmetall AG,Germany
-HEN3.DE,Henkel AG & Co. KGaA,Germany
-VEEV,Veeva Systems Inc.,United States
+RVMD,"Revolution Medicines, Inc.",United States
 SGO.PA,Compagnie de Saint-Gobain S.A.,France
-WEC,"WEC Energy Group, Inc.",United States
 CIEN,Ciena Corporation,United States
 FOXA,Fox Corporation,United States
+WEC,"WEC Energy Group, Inc.",United States
+HEN3.DE,Henkel AG & Co. KGaA,Germany
 MBG.DE,Mercedes-Benz Group AG,Germany
-STM,STMicroelectronics N.V.,Switzerland
-TLX.DE,Talanx AG,Germany
-ODFL,"Old Dominion Freight Line, Inc.",United States
 HNR1.DE,Hannover Rück SE,Germany
+TLX.DE,Talanx AG,Germany
+STM,STMicroelectronics N.V.,Switzerland
+ODFL,"Old Dominion Freight Line, Inc.",United States
 DTG.DE,Daimler Truck Holding AG,Germany
 PEG,Public Service Enterprise Group Incorporated,United States
+GMAB.CO,Genmab A/S,Denmark
+ALC.SW,Alcon Inc.,Switzerland
 TER,"Teradyne, Inc.",United States
 CBK.DE,Commerzbank AG,Germany
-GMAB.CO,Genmab A/S,Denmark
-HIG,"The Hartford Insurance Group, Inc.",United States
 BMW.DE,Bayerische Motoren Werke Aktiengesellschaft,Germany
-ALC.SW,Alcon Inc.,Switzerland
+HIG,"The Hartford Insurance Group, Inc.",United States
 HSY,The Hershey Company,United States
 HEI.DE,Heidelberg Materials AG,Germany
-ALAB,"Astera Labs, Inc.",United States
 TEAM,Atlassian Corporation,Australia
-MCHP,Microchip Technology Incorporated,United States
-IMB.L,Imperial Brands PLC,United Kingdom
-ABN.AS,ABN AMRO Bank N.V.,Netherlands
-VOW3.DE,Volkswagen AG,Germany
 MDLN,Medline Inc.,United States
-IR,Ingersoll Rand Inc.,United States
-MTD,Mettler-Toledo International Inc.,Switzerland
+ALAB,"Astera Labs, Inc.",United States
+VOW3.DE,Volkswagen AG,Germany
+MCHP,Microchip Technology Incorporated,United States
+ABN.AS,ABN AMRO Bank N.V.,Netherlands
+IMB.L,Imperial Brands PLC,United Kingdom
 AD.AS,Koninklijke Ahold Delhaize N.V.,Netherlands
-ERIC-B.ST,Telefonaktiebolaget LM Ericsson (publ),Sweden
 NTAP,"NetApp, Inc.",United States
+MTD,Mettler-Toledo International Inc.,Switzerland
+IR,Ingersoll Rand Inc.,United States
+ERIC-B.ST,Telefonaktiebolaget LM Ericsson (publ),Sweden
 ASM.AS,ASM International NV,Netherlands
-REP.MC,"Repsol, S.A.",Spain
-NTR.TO,Nutrien Ltd.,Canada
-ADM,Archer-Daniels-Midland Company,United States
-ILMN,"Illumina, Inc.",United States
 ZTS,Zoetis Inc.,United States
+NTR.TO,Nutrien Ltd.,Canada
+REP.MC,"Repsol, S.A.",Spain
 PCG,PG&E Corporation,United States
-EQT,EQT Corporation,United States
+ADM,Archer-Daniels-Midland Company,United States
 FRE.DE,Fresenius SE & Co. KGaA,Germany
-VG,"Venture Global, Inc.",United States
+VOD.L,Vodafone Group Public Limited Company,United Kingdom
+EQT,EQT Corporation,United States
 ARES,Ares Management Corporation,United States
 KNIN.SW,Kuehne + Nagel International AG,Switzerland
-VOD.L,Vodafone Group Public Limited Company,United Kingdom
 ADS.DE,adidas AG,Germany
+ILMN,"Illumina, Inc.",United States
 AWK,"American Water Works Company, Inc.",United States
 NSIS-B.CO,Novozymes A/S,Denmark
+VG,"Venture Global, Inc.",United States
 2378.HK,Prudential plc,Hong Kong
-KHC,The Kraft Heinz Company,United States
 EXPE,"Expedia Group, Inc.",United States
-OTIS,Otis Worldwide Corporation,United States
-MSTR,Strategy Inc,United States
-DG,Dollar General Corporation,United States
-FISV,"Fiserv, Inc.",United States
-DSFIR.SW,DSM-Firmenich AG,Switzerland
-AV.L,Aviva plc,United Kingdom
-CPAY,"Corpay, Inc.",United States
 VRSN,"VeriSign, Inc.",United States
-CPNG,"Coupang, Inc.",United States
+OTIS,Otis Worldwide Corporation,United States
+KHC,The Kraft Heinz Company,United States
+DSFIR.SW,DSM-Firmenich AG,Switzerland
+DG,Dollar General Corporation,United States
+CPAY,"Corpay, Inc.",United States
+CTSH,Cognizant Technology Solutions Corporation,United States
 AXON,"Axon Enterprise, Inc.",United States
-VLTO,Veralto Corporation,United States
+AV.L,Aviva plc,United Kingdom
 PHIA.AS,Koninklijke Philips N.V.,Netherlands
 SAMPO.HE,Sampo Oyj,Finland
-CTSH,Cognizant Technology Solutions Corporation,United States
-HOT.DE,HOCHTIEF Aktiengesellschaft,Germany
-HBAN,Huntington Bancshares Incorporated,United States
-AMS.MC,"Amadeus IT Group, S.A.",Spain
-ORSTED.CO,Ørsted A/S,Denmark
-CRWV,"CoreWeave, Inc.",United States
-VIE.PA,Veolia Environnement SA,France
-ADYEN.AS,Adyen N.V.,Netherlands
+VLTO,Veralto Corporation,United States
 HPQ,HP Inc.,United States
+CPNG,"Coupang, Inc.",United States
+FISV,"Fiserv, Inc.",United States
+HBAN,Huntington Bancshares Incorporated,United States
+ADYEN.AS,Adyen N.V.,Netherlands
+AMS.MC,"Amadeus IT Group, S.A.",Spain
+HOT.DE,HOCHTIEF Aktiengesellschaft,Germany
+ORSTED.CO,Ørsted A/S,Denmark
+VIE.PA,Veolia Environnement SA,France
+MSTR,Strategy Inc,United States
+DLTR,"Dollar Tree, Inc.",United States
 RYA.IR,Ryanair Holdings plc,Ireland
 HM-B.ST,H & M Hennes & Mauritz AB (publ),Sweden
-DLTR,"Dollar Tree, Inc.",United States
 TW,Tradeweb Markets Inc.,United States
 VER.VI,VERBUND AG,Austria
+CRWV,"CoreWeave, Inc.",United States
 CHD,"Church & Dwight Co., Inc.",United States
 PPL,PPL Corporation,United States
 DXCM,"DexCom, Inc.",United States
-ECHO,EchoStar Corporation,United States
+ZM,"Zoom Communications, Inc.",United States
 ON,ON Semiconductor Corporation,United States
 AM.PA,Dassault Aviation société anonyme,France
-IHG,InterContinental Hotels Group PLC,United Kingdom
+ECHO,EchoStar Corporation,United States
 VWS.CO,Vestas Wind Systems A/S,Denmark
-ZM,"Zoom Communications, Inc.",United States
-VRSK,"Verisk Analytics, Inc.",United States
 HAL,Halliburton Company,United States
-TPR,"Tapestry, Inc.",United States
-IAG.L,International Consolidated Airlines Group S.A.,United Kingdom
-COIN,"Coinbase Global, Inc.",United States
-OMC,Omnicom Group Inc.,United States
-GPN,Global Payments Inc.,United States
+VRSK,"Verisk Analytics, Inc.",United States
+IHG,InterContinental Hotels Group PLC,United Kingdom
 HLAG.DE,Hapag-Lloyd Aktiengesellschaft,Germany
-Q,"Qnity Electronics, Inc.",United States
+TPR,"Tapestry, Inc.",United States
+OMC,Omnicom Group Inc.,United States
+IAG.L,International Consolidated Airlines Group S.A.,United Kingdom
+RBRK,"Rubrik, Inc.",United States
+GPN,Global Payments Inc.,United States
+COIN,"Coinbase Global, Inc.",United States
 STZ,"Constellation Brands, Inc.",United States
-OMV.VI,OMV Aktiengesellschaft,Austria
 USFD,US Foods Holding Corp.,United States
 DIM.PA,Sartorius Stedim Biotech S.A.,France
-UTHR,United Therapeutics Corporation,United States
+OMV.VI,OMV Aktiengesellschaft,Austria
 22UA.DE,BioNTech SE,Germany
-RL,Ralph Lauren Corporation,United States
+Q,"Qnity Electronics, Inc.",United States
+UTHR,United Therapeutics Corporation,United States
 ALNY,"Alnylam Pharmaceuticals, Inc.",United States
-KER.PA,Kering SA,France
-XPO,"XPO, Inc.",United States
+RL,Ralph Lauren Corporation,United States
 K.TO,Kinross Gold Corporation,Canada
 VTRS,Viatris Inc.,United States
-NN.AS,NN Group N.V.,Netherlands
-RF,Regions Financial Corporation,United States
+KER.PA,Kering SA,France
 EBK.DE,EnBW Energie Baden-Württemberg AG,Germany
-CMS,CMS Energy Corporation,United States
+RF,Regions Financial Corporation,United States
 LVS,Las Vegas Sands Corp.,United States
-SRT3.DE,Sartorius Aktiengesellschaft,Germany
-GEBN.SW,Geberit AG,Switzerland
 CAP.PA,Capgemini SE,France
+XPO,"XPO, Inc.",United States
+NN.AS,NN Group N.V.,Netherlands
+SRT3.DE,Sartorius Aktiengesellschaft,Germany
+CMS,CMS Energy Corporation,United States
+GEBN.SW,Geberit AG,Switzerland
+WKL.AS,Wolters Kluwer N.V.,Netherlands
 TSN,"Tyson Foods, Inc.",United States
 AMUN.PA,Amundi S.A.,France
-WKL.AS,Wolters Kluwer N.V.,Netherlands
-AFRM,"Affirm Holdings, Inc.",United States
 PTC,PTC Inc.,United States
 DD,"DuPont de Nemours, Inc.",United States
+AFRM,"Affirm Holdings, Inc.",United States
+LGEN.L,Legal & General Group Plc,United Kingdom
 STMN.SW,Straumann Holding AG,Switzerland
 SOON.SW,Sonova Holding AG,Switzerland
-LGEN.L,Legal & General Group Plc,United Kingdom
 RBI.VI,Raiffeisen Bank International AG,Austria
-FTV,Fortive Corporation,United States
 NRG,"NRG Energy, Inc.",United States
-KEY,KeyCorp,United States
 TEF.MC,"Telefónica, S.A.",Spain
-MTX.DE,MTU Aero Engines AG,Germany
 SYF,Synchrony Financial,United States
-FDXF,"FedEx Freight Holding Company, Inc.",United States
-EXE,Expand Energy Corporation,United States
-TSCO,Tractor Supply Company,United States
-BEI.DE,Beiersdorf Aktiengesellschaft,Germany
+FTV,Fortive Corporation,United States
+KEY,KeyCorp,United States
+MTX.DE,MTU Aero Engines AG,Germany
 CNH,CNH Industrial N.V.,United Kingdom
-RI.PA,Pernod Ricard SA,France
-LEN,Lennar Corporation,United States
+EXE,Expand Energy Corporation,United States
 SWKS,"Skyworks Solutions, Inc.",United States
-PR,Permian Resources Corporation,United States
-CLNX.MC,"Cellnex Telecom, S.A.",Spain
+FDXF,"FedEx Freight Holding Company, Inc.",United States
+RI.PA,Pernod Ricard SA,France
+BEI.DE,Beiersdorf Aktiengesellschaft,Germany
+TSCO,Tractor Supply Company,United States
+LEN,Lennar Corporation,United States
 8TRA.DE,Traton SE,Germany
+CLNX.MC,"Cellnex Telecom, S.A.",Spain
 6690.HK,"Haier Smart Home Co., Ltd.",China
-GIS,"General Mills, Inc.",United States
 KPN.AS,Koninklijke KPN N.V.,Netherlands
+PR,Permian Resources Corporation,United States
 UN0.DE,Uniper SE,Germany
+GIS,"General Mills, Inc.",United States
 SAB.MC,"Banco de Sabadell, S.A.",Spain
 BBIO,"BridgeBio Pharma, Inc.",United States
 KBX.DE,Knorr-Bremse AG,Germany
 CHTR,"Charter Communications, Inc.",United States
-AGS.BR,ageas SA/NV,Belgium
-SOFI,"SoFi Technologies, Inc.",United States
 CW,Curtiss-Wright Corporation,United States
-VNA.DE,Vonovia SE,Germany
+SOFI,"SoFi Technologies, Inc.",United States
 JHX,James Hardie Industries plc,Ireland
-SMCI,"Super Micro Computer, Inc.",United States
-WRT1V.HE,Wärtsilä Oyj Abp,Finland
 JAZZ,Jazz Pharmaceuticals plc,Ireland
+VNA.DE,Vonovia SE,Germany
 ALLE,Allegion plc,Ireland
+SMCI,"Super Micro Computer, Inc.",United States
 EXO.AS,Exor N.V.,Netherlands
-FSLR,"First Solar, Inc.",United States
+WRT1V.HE,Wärtsilä Oyj Abp,Finland
 COLO-B.CO,Coloplast A/S,Denmark
+FSLR,"First Solar, Inc.",United States
 CON.DE,Continental Aktiengesellschaft,Germany
 ARMK,Aramark,United States
 ZBRA,Zebra Technologies Corporation,United States
-MTZ,"MasTec, Inc.",United States
 NVR,"NVR, Inc.",United States
 URW.PA,Unibail-Rodamco-Westfield SE,France
 SY1.DE,Symrise AG,Germany
 SJM,The J. M. Smucker Company,United States
+MTZ,"MasTec, Inc.",United States
+JBS,JBS N.V.,Netherlands
 DT,"Dynatrace, Inc.",United States
 DWS.DE,DWS Group GmbH & Co. KGaA,Germany
-MKSI,MKS Inc.,United States
-STR.VI,Strabag SE,Austria
-JBS,JBS N.V.,Netherlands
 PNFP,"Pinnacle Financial Partners, Inc.",United States
+MKSI,MKS Inc.,United States
 LOGN.SW,Logitech International S.A.,Switzerland
+STR.VI,Strabag SE,Austria
 CLX,The Clorox Company,United States
+CDE,"Coeur Mining, Inc.",United States
+CSGP,"CoStar Group, Inc.",United States
 MAP.MC,"Mapfre, S.A.",Spain
 METSO.HE,Metso Oyj,Finland
-CSGP,"CoStar Group, Inc.",United States
-DKS,"DICK'S Sporting Goods, Inc.",United States
-BG.VI,BAWAG Group AG,Austria
-TXRH,"Texas Roadhouse, Inc.",United States
 BJ,"BJ's Wholesale Club Holdings, Inc.",United States
-CDE,"Coeur Mining, Inc.",United States
+BSY,"Bentley Systems, Incorporated",United States
+DKS,"DICK'S Sporting Goods, Inc.",United States
+TXRH,"Texas Roadhouse, Inc.",United States
+TIT.MI,Telecom Italia S.p.A.,Italy
 GME,GameStop Corp.,United States
 G1A.DE,GEA Group Aktiengesellschaft,Germany
-BSY,"Bentley Systems, Incorporated",United States
-TIT.MI,Telecom Italia S.p.A.,Italy
+BG.VI,BAWAG Group AG,Austria
 DHER.DE,Delivery Hero SE,Germany
 TEM,"Tempus AI, Inc.",United States
-LII,Lennox International Inc.,United States
-BESI.AS,BE Semiconductor Industries N.V.,Netherlands
-PINS,"Pinterest, Inc.",United States
-AC.PA,Accor SA,France
 UPM.HE,UPM-Kymmene Oyj,Finland
+PINS,"Pinterest, Inc.",United States
+BESI.AS,BE Semiconductor Industries N.V.,Netherlands
+LII,Lennox International Inc.,United States
+AC.PA,Accor SA,France
 LULU,lululemon athletica inc.,Canada
-CRCL,Circle Internet Group,United States
-HAG.DE,Hensoldt AG,Germany
-LHA.DE,Deutsche Lufthansa AG,Germany
-COO,"The Cooper Companies, Inc.",United States
 MLI,"Mueller Industries, Inc.",United States
+LHA.DE,Deutsche Lufthansa AG,Germany
+HAG.DE,Hensoldt AG,Germany
+COO,"The Cooper Companies, Inc.",United States
+CRCL,Circle Internet Group,United States
 GSAT,"Globalstar, Inc.",United States
 AIT,"Applied Industrial Technologies, Inc.",United States
+ALGN,"Align Technology, Inc.",United States
+ANT,"Anthropic, PBC",United States
 CFR.SW,Compagnie Financière Richemont SA,Switzerland
 LISP.SW,Chocoladefabriken Lindt & Sprüngli AG,Switzerland
 LONN.SW,Lonza Group AG,Switzerland
@@ -547,59 +549,58 @@ NEE,"NextEra Energy, Inc.",United States
 3750.HK,"Contemporary Amperex Technology Co., Limited",China
 6758.T,Sony Group Corporation,Japan
 ACN,Accenture plc,Ireland
-PGR,The Progressive Corporation,United States
-ETN,Eaton Corporation plc,Ireland
 LOW,"Lowe's Companies, Inc.",United States
+ETN,Eaton Corporation plc,Ireland
+PGR,The Progressive Corporation,United States
+FTNT,"Fortinet, Inc.",United States
 STX,Seagate Technology Holdings plc,Singapore
 MCK,McKesson Corporation,United States
 PLD,"Prologis, Inc.",United States
 2318.HK,"Ping An Insurance (Group) Company of China, Ltd.",China
-FTNT,"Fortinet, Inc.",United States
 8058.T,Mitsubishi Corporation,Japan
 COF,Capital One Financial Corporation,United States
 1088.HK,China Shenhua Energy Company Limited,China
 9984.T,SoftBank Group Corp.,Japan
 MRSH,"Marsh & McLennan Companies, Inc.",United States
-PWR,"Quanta Services, Inc.",United States
 EQIX,"Equinix, Inc.",United States
-8001.T,ITOCHU Corporation,Japan
+PWR,"Quanta Services, Inc.",United States
 HCA,"HCA Healthcare, Inc.",United States
+8001.T,ITOCHU Corporation,Japan
 TT,Trane Technologies plc,Ireland
 MNST,Monster Beverage Corporation,United States
+AMT,American Tower Corporation,United States
 KKR,KKR & Co. Inc.,United States
 9432.T,"NTT, Inc.",Japan
-AMT,American Tower Corporation,United States
+ARGX,argenx SE,Netherlands
 DASH,"DoorDash, Inc.",United States
 SPG,"Simon Property Group, Inc.",United States
-ARGX,argenx SE,Netherlands
 ORLY,"O'Reilly Automotive, Inc.",United States
 4502.T,Takeda Pharmaceutical Company Limited,Japan
 AON,Aon plc,Ireland
-COR,"Cencora, Inc.",United States
 GWW,"W.W. Grainger, Inc.",United States
+COR,"Cencora, Inc.",United States
 0386.HK,China Petroleum & Chemical Corporation,China
-MPWR,"Monolithic Power Systems, Inc.",United States
 9999.HK,"NetEase, Inc.",China
 TDG,TransDigm Group Incorporated,United States
-HOOD,"Robinhood Markets, Inc.",United States
+MPWR,"Monolithic Power Systems, Inc.",United States
 7974.T,"Nintendo Co., Ltd.",Japan
-UCB.BR,UCB SA,Belgium
-1211.HK,BYD Company Limited,China
-2914.T,Japan Tobacco Inc.,Japan
 CRH,CRH plc,Ireland
+1211.HK,BYD Company Limited,China
+UCB.BR,UCB SA,Belgium
+HOOD,"Robinhood Markets, Inc.",United States
+2914.T,Japan Tobacco Inc.,Japan
 AFL,Aflac Incorporated,United States
 HO.PA,Thales S.A.,France
 O,Realty Income Corporation,United States
 GRMN,Garmin Ltd.,Switzerland
-CCEP.L,Coca-Cola Europacific Partners PLC,United Kingdom
 INFY,Infosys Limited,India
-AZO,"AutoZone, Inc.",United States
+CCEP.L,Coca-Cola Europacific Partners PLC,United Kingdom
 CVNA,Carvana Co.,United States
+AZO,"AutoZone, Inc.",United States
 KDP,Keurig Dr Pepper Inc.,United States
 DVN,Devon Energy Corporation,United States
-BKR,Baker Hughes Company,United States
 ROP,"Roper Technologies, Inc.",United States
-KBC.BR,KBC Group NV,Belgium
+BKR,Baker Hughes Company,United States
 AENA.MC,"Aena S.M.E., S.A.",Spain
 STT,State Street Corporation,United States
 AMP,"Ameriprise Financial, Inc.",United States
@@ -607,108 +608,104 @@ DANSKE.CO,Danske Bank A/S,Denmark
 6752.T,Panasonic Holdings Corporation,Japan
 PST.MI,Poste Italiane S.p.A.,Italy
 AIG,"American International Group, Inc.",United States
-6367.T,"Daikin Industries,Ltd.",Japan
 SYY,Sysco Corporation,United States
+6367.T,"Daikin Industries,Ltd.",Japan
 RKLB,Rocket Lab Corporation,United States
 LR.PA,Legrand SA,France
-BMPS.MI,Banca Monte dei Paschi di Siena S.p.A.,Italy
 CCI,Crown Castle Inc.,United States
+BMPS.MI,Banca Monte dei Paschi di Siena S.p.A.,Italy
 UAL,"United Airlines Holdings, Inc.",United States
 LDO.MI,Leonardo S.p.a.,Italy
 PRY.MI,Prysmian S.p.A.,Italy
 IBKR,"Interactive Brokers Group, Inc.",United States
 UMG.AS,Universal Music Group N.V.,Netherlands
 9618.HK,"JD.com, Inc.",China
-0669.HK,Techtronic Industries Company Limited,Hong Kong
 RMD,ResMed Inc.,United States
+0669.HK,Techtronic Industries Company Limited,Hong Kong
 DSY.PA,Dassault Systèmes SE,France
 NTGY.MC,"Naturgy Energy Group, S.A.",Spain
 NBIS,Nebius Group N.V.,Netherlands
-6301.T,Komatsu Ltd.,Japan
 TWLO,Twilio Inc.,United States
-PUB.PA,Publicis Groupe S.A.,France
-ES,Eversource Energy,United States
-BPE.MI,BPER Banca SpA,Italy
 ULTA,"Ulta Beauty, Inc.",United States
-BSP,Bending Spoons S.p.A.,Italy
 PPG,"PPG Industries, Inc.",United States
+BPE.MI,BPER Banca SpA,Italy
+BSP,Bending Spoons S.p.A.,Italy
+ES,Eversource Energy,United States
 7751.T,Canon Inc.,Japan
 ACS.MC,"ACS, Actividades de Construcción y Servicios, S.A.",Spain
 FTI,TechnipFMC plc,United Kingdom
-UNI.MI,Unipol Assicurazioni S.p.A.,Italy
+XYL,Xylem Inc.,United States
 LUV,Southwest Airlines Co.,United States
 2338.HK,"Weichai Power Co., Ltd.",China
 SRG.MI,Snam S.p.A.,Italy
-XYL,Xylem Inc.,United States
 MB.MI,Mediobanca Banca di Credito Finanziario S.p.A.,Italy
-9992.HK,Pop Mart International Group Limited,China
 TROW,"T. Rowe Price Group, Inc.",United States
+9992.HK,Pop Mart International Group Limited,China
 JBHT,"J.B. Hunt Transport Services, Inc.",United States
 BAMI.MI,Banco BPM S.p.A.,Italy
-9888.HK,"Baidu, Inc.",China
 WIT,Wipro Limited,India
-DOW,Dow Inc.,United States
 IFF,International Flavors & Fragrances Inc.,United States
-TRN.MI,Terna S.p.A.,Italy
+9888.HK,"Baidu, Inc.",China
+DOW,Dow Inc.,United States
 EFX,Equifax Inc.,United States
+TRN.MI,Terna S.p.A.,Italy
+UNI.MI,Unipol Assicurazioni S.p.A.,Italy
 ZBH,"Zimmer Biomet Holdings, Inc.",United States
-CARL-B.CO,Carlsberg A/S,Denmark
+CARL-A.CO,Carlsberg A/S,Denmark
 EN.PA,Bouygues SA,France
 1347.HK,Hua Hong Grace Semiconductor Limited,China
 CHKP,Check Point Software Technologies Ltd.,Israel
 ASRNL.AS,ASR Nederland N.V.,Netherlands
-BALL,Ball Corporation,United States
-WMG,Warner Music Group Corp.,United States
-BMED.MI,Banca Mediolanum S.p.A.,Italy
 IP,International Paper Company,United States
+WMG,Warner Music Group Corp.,United States
+BALL,Ball Corporation,United States
+BMED.MI,Banca Mediolanum S.p.A.,Italy
 ELI.BR,Elia Group SA/NV,Belgium
 0175.HK,Geely Automobile Holdings Limited,Hong Kong
-IPN.PA,Ipsen S.A.,France
 SWK,"Stanley Black & Decker, Inc.",United States
-BVI.PA,Bureau Veritas SA,France
+IPN.PA,Ipsen S.A.,France
 HAS,"Hasbro, Inc.",United States
-TRYG.CO,Tryg A/S,Denmark
+BVI.PA,Bureau Veritas SA,France
 AKAM,"Akamai Technologies, Inc.",United States
+TRYG.CO,Tryg A/S,Denmark
 FBK.MI,FinecoBank Banca Fineco S.p.A.,Italy
 2600.HK,Aluminum Corporation of China Limited,China
-FIS,"Fidelity National Information Services, Inc.",United States
 BAX,Baxter International Inc.,United States
+FIS,"Fidelity National Information Services, Inc.",United States
 MKC,"McCormick & Company, Incorporated",United States
-ADP.PA,Aeroports de Paris SA,France
-BMRN,BioMarin Pharmaceutical Inc.,United States
 LOTB.BR,Lotus Bakeries NV,Belgium
+ADP.PA,Aeroports de Paris SA,France
 BKT.MC,"Bankinter, S.A.",Spain
+BMRN,BioMarin Pharmaceutical Inc.,United States
 AGN.AS,Aegon Ltd.,Netherlands
 AKZA.AS,Akzo Nobel N.V.,Netherlands
-IDR.MC,"Indra Sistemas, S.A.",Spain
 GET.PA,Getlink SE,France
+IDR.MC,"Indra Sistemas, S.A.",Spain
 LI.PA,Klépierre SA,France
 TUB.BR,Financière de Tubize SA,Belgium
-DPZ,"Domino's Pizza, Inc.",United States
 FGR.PA,Eiffage SA,France
+DPZ,"Domino's Pizza, Inc.",United States
 MONC.MI,Moncler S.p.A.,Italy
-BIM.PA,bioMérieux S.A.,France
-HLUN-B.CO,H. Lundbeck A/S,Denmark
 BOL.PA,Bolloré SE,France
-6594.T,Nidec Corporation,Japan
+BIM.PA,bioMérieux S.A.,France
 RXL.PA,Rexel S.A.,France
+6594.T,Nidec Corporation,Japan
+HLUN-B.CO,H. Lundbeck A/S,Denmark
 ANA.MC,"Acciona, S.A.",Spain
 0763.HK,ZTE Corporation,China
-ALGN,"Align Technology, Inc.",United States
+HRL,Hormel Foods Corporation,United States
 7309.T,Shimano Inc.,Japan
-DECK,Deckers Outdoor Corporation,United States
+DEMANT.CO,Demant A/S,Denmark
 AZN.L,AstraZeneca PLC,United Kingdom
 BHP.AX,BHP Group Limited,Australia
 SAN.L,Santander UK plc,United Kingdom
 9766.T,Konami Group Corporation,Japan
 ANTO.L,Antofagasta plc,United Kingdom
-III.L,3i Group Ord,United Kingdom
 SUNB,"Sunbelt Rentals Holdings, Inc.",United States
 BT-A.L,BT Group plc,United Kingdom
 A5G.IR,AIB Group plc,Ireland
-NXT.L,NEXT plc,United Kingdom
 1038.HK,CK Infrastructure Holdings Limited,Hong Kong
-HLMA.L,Halma plc,United Kingdom
+NXT.L,NEXT plc,United Kingdom
 ABF.L,Associated British Foods plc,United Kingdom
 SGRO.L,SEGRO Plc,United Kingdom
 ADM.L,Admiral Group plc,United Kingdom
@@ -716,22 +713,22 @@ INF.L,Informa plc,United Kingdom
 UU.L,United Utilities Group PLC,United Kingdom
 SGE.L,The Sage Group plc,United Kingdom
 SVT.L,Severn Trent PLC,United Kingdom
-SN.L,Smith & Nephew plc,United Kingdom
-S32.AX,South32 Limited,Australia
 AAF.L,Airtel Africa Plc,United Kingdom
+S32.AX,South32 Limited,Australia
+SN.L,Smith & Nephew plc,United Kingdom
 RTO.L,Rentokil Initial plc,United Kingdom
 DPLM.L,Diploma PLC,United Kingdom
 BNZL.L,Bunzl plc,United Kingdom
 MICC.AS,The Magnum Ice Cream Company N.V.,Netherlands
 ITRK.L,Intertek Group plc,United Kingdom
 MKS.L,Marks and Spencer Group plc,United Kingdom
+EDV.L,Endeavour Mining plc,United Kingdom
 SDLF.L,Standard Life plc,United Kingdom
 WISE.L,Wise Group plc,United Kingdom
-EDV.L,Endeavour Mining plc,United Kingdom
 HAL.AS,HAL Trust,Netherlands
 PBR,Petróleo Brasileiro S.A. - Petrobras,Brazil
-FER,Ferrovial N.V.,Netherlands
 VALE,Vale S.A.,Brazil
+FER,Ferrovial N.V.,Netherlands
 BBD,Banco Bradesco S.A.,Brazil
 PUIG.MC,"Puig Brands, S.A.",Spain
 TS,Tenaris S.A.,Luxembourg
@@ -739,6 +736,7 @@ TPRO.MI,Technoprobe S.p.A.,Italy
 ATCO-A.ST,Atlas Copco AB (publ),Sweden
 VOLV-B.ST,AB Volvo (publ),Sweden
 SHB-A.ST,Svenska Handelsbanken AB (publ),Sweden
+DNB.OL,DNB Bank ASA,Norway
 SWED-A.ST,Swedbank AB (publ),Sweden
 ASSA-B.ST,ASSA ABLOY AB (publ),Sweden
 SAND.ST,Sandvik AB (publ),Sweden
@@ -747,8 +745,8 @@ EQT.ST,EQT AB (publ),Sweden
 SAAB-B.ST,Saab AB (publ),Sweden
 HEXA-B.ST,Hexagon AB (publ),Sweden
 EPI-A.ST,Epiroc AB (publ),Sweden
-ALFA.ST,Alfa Laval AB (publ),Sweden
 INDU-C.ST,AB Industrivärden (publ),Sweden
+ALFA.ST,Alfa Laval AB (publ),Sweden
 TELIA.ST,Telia Company AB (publ),Sweden
 ESSITY-B.ST,Essity AB (publ),Sweden
 SOBI.ST,Swedish Orphan Biovitrum AB (publ),Sweden
@@ -758,19 +756,17 @@ EVO.ST,Evolution AB (publ),Sweden
 LUND-B.ST,L E Lundbergföretagen AB (publ),Sweden
 BOL.ST,Boliden AB (publ),Sweden
 LATO-B.ST,Investment AB Latour (publ),Sweden
-SKA-B.ST,Skanska AB (publ),Sweden
 LIFCO-B.ST,Lifco AB (publ),Sweden
+SKA-B.ST,Skanska AB (publ),Sweden
 SKF-B.ST,AB SKF (publ),Sweden
 TEL2-B.ST,Tele2 AB (publ),Sweden
 EQNR.OL,Equinor ASA,Norway
-DNB.OL,DNB Bank ASA,Norway
 KOG.OL,Kongsberg Gruppen ASA,Norway
 AKRBP.OL,Aker BP ASA,Norway
-TEL.OL,Telenor ASA,Norway
 GJF.OL,Gjensidige Forsikring ASA,Norway
 NHY.OL,Norsk Hydro ASA,Norway
-VAR.OL,Vår Energi ASA,Norway
 MOWI.OL,Mowi ASA,Norway
+VAR.OL,Vår Energi ASA,Norway
 KNEBV.HE,KONE Oyj,Finland
 FORTUM.HE,Fortum Oyj,Finland
 NESTE.HE,Neste Oyj,Finland
@@ -818,6 +814,7 @@ JMT.LS,"Jerónimo Martins, SGPS, S.A.",Portugal
 8591.T,ORIX Corporation,Japan
 5108.T,Bridgestone Corporation,Japan
 4568.T,"Daiichi Sankyo Company, Limited",Japan
+6301.T,Komatsu Ltd.,Japan
 4503.T,Astellas Pharma Inc.,Japan
 6723.T,Renesas Electronics Corporation,Japan
 6954.T,Fanuc Corporation,Japan
@@ -826,6 +823,10 @@ JMT.LS,"Jerónimo Martins, SGPS, S.A.",Portugal
 6902.T,DENSO Corporation,Japan
 5802.T,"Sumitomo Electric Industries, Ltd.",Japan
 8802.T,"Mitsubishi Estate Co., Ltd.",Japan
+4901.T,FUJIFILM Holdings Corporation,Japan
+8601.T,Daiwa Securities Group Inc.,Japan
+9531.T,"Tokyo Gas Co.,Ltd.",Japan
+9532.T,"Osaka Gas Co., Ltd.",Japan
 8795.T,"T&D Holdings, Inc.",Japan
 8697.T,"Japan Exchange Group, Inc.",Japan
 3407.T,Asahi Kasei Corporation,Japan
@@ -853,12 +854,10 @@ WBC.AX,Westpac Banking Corporation,Australia
 ANZ.AX,ANZ Group Holdings Limited,Australia
 NAB.AX,National Australia Bank Limited,Australia
 CSL.AX,CSL Limited,Australia
-MQG.AX,Macquarie Group Limited,Australia
 WES.AX,Wesfarmers Limited,Australia
 WDS.AX,Woodside Energy Group Ltd,Australia
 GMG.AX,Goodman Group,Australia
 TLS.AX,Telstra Group Limited,Australia
-WOW.AX,Woolworths Group Limited,Australia
 TCL.AX,Transurban Group,Australia
 FMG.AX,Fortescue Ltd,Australia
 QBE.AX,QBE Insurance Group Limited,Australia
@@ -1006,14 +1005,15 @@ BN4.SI,Keppel Ltd.,Singapore
 2383.TW,"Elite Material Co., Ltd.",Taiwan
 2882.TW,"Cathay Financial Holding Co., Ltd.",Taiwan
 3037.TW,Unimicron Technology Corp.,Taiwan
-2891.TW,"CTBC Financial Holding Co., Ltd.",Taiwan
-2412.TW,"Chunghwa Telecom Co., Ltd.",Taiwan
-2408.TW,Nanya Technology Corporation,Taiwan
-2303.TW,United Microelectronics Corporation,Taiwan
-3017.TW,"Asia Vital Components Co., Ltd.",Taiwan
-2382.TW,Quanta Computer Inc.,Taiwan
-6669.TW,Wiwynn Corporation,Taiwan
+000660.KS,SK hynix Inc.,South Korea
+402340.KS,"SK Square Co., Ltd.",South Korea
+009150.KS,"Samsung Electro-Mechanics Co., Ltd.",South Korea
+373220.KS,"LG Energy Solution, Ltd.",South Korea
 005380.KS,Hyundai Motor Company,South Korea
+207940.KS,"Samsung Biologics Co.,Ltd.",South Korea
+105560.KS,KB Financial Group Inc.,South Korea
+068270.KS,"Celltrion, Inc.",South Korea
+032830.KS,"Samsung Life Insurance Co., Ltd.",South Korea
 028260.KS,Samsung C&T Corporation,South Korea
 055550.KS,"Shinhan Financial Group Co., Ltd.",South Korea
 000270.KS,Kia Corporation,South Korea
@@ -1066,18 +1066,18 @@ SU.TO,Suncor Energy Inc.,Canada
 CNR.TO,Canadian National Railway Company,Canada
 TRP.TO,TC Energy Corporation,Canada
 BCE.TO,BCE Inc.,Canada
-IMO.TO,Imperial Oil Limited,Canada
 GWO.TO,Great-West Lifeco Inc.,Canada
+IMO.TO,Imperial Oil Limited,Canada
 L.TO,Loblaw Companies Limited,Canada
 NA.TO,National Bank of Canada,Canada
 ATD.TO,Alimentation Couche-Tard Inc.,Canada
 CVE.TO,Cenovus Energy Inc.,Canada
 FNV.TO,Franco-Nevada Corporation,Canada
-CSU.TO,Constellation Software Inc.,Canada
 TRI.TO,Thomson Reuters Corporation,Canada
+CSU.TO,Constellation Software Inc.,Canada
 WCN,"Waste Connections, Inc.",United States
-POW.TO,Power Corporation of Canada,Canada
 DOL.TO,Dollarama Inc.,Canada
+POW.TO,Power Corporation of Canada,Canada
 FFH.TO,Fairfax Financial Holdings Limited,Canada
 SLF.TO,Sun Life Financial Inc.,Canada
 BIP,Brookfield Infrastructure Partners Inc.,United States
@@ -1086,42 +1086,43 @@ FTS.TO,Fortis Inc.,Canada
 WN.TO,George Weston Limited,Canada
 PPL.TO,Pembina Pipeline Corporation,Canada
 CCO.TO,Cameco Corporation,Canada
-CLS.TO,Celestica Inc.,Canada
-TECK-B.TO,Teck Resources Limited,Canada
 QSR,Restaurant Brands International Inc.,United States
+TECK-B.TO,Teck Resources Limited,Canada
+CLS.TO,Celestica Inc.,Canada
+CBRS,Cerebras Systems Inc.,United States
 H.TO,Hydro One Limited,Canada
 BBD-B.TO,Bombardier Inc.,Canada
 PWF-PT.TO,Power Financial Corporation,Canada
-WSP.TO,WSP Global Inc.,Canada
 RCI-B.TO,Rogers Communications Inc.,Canada
+WSP.TO,WSP Global Inc.,Canada
 GFL,GFL Environmental Inc.,United States
-TOU.TO,Tourmaline Oil Corp.,Canada
-RBA,"RB Global, Inc.",United States
+RDDT,"Reddit, Inc.",United States
 GIB-A.TO,CGI Inc.,Canada
+RBA,"RB Global, Inc.",United States
+TOU.TO,Tourmaline Oil Corp.,Canada
 OVV,Ovintiv Inc.,United States
 MG.TO,Magna International Inc.,Canada
-FM.TO,First Quantum Minerals Ltd.,Canada
-EMA.TO,Emera Incorporated,Canada
 T.TO,TELUS Corporation,Canada
+EMA.TO,Emera Incorporated,Canada
+FM.TO,First Quantum Minerals Ltd.,Canada
 WCP.TO,Whitecap Resources Inc.,Canada
-IGM.TO,IGM Financial Inc.,Canada
 MRU.TO,Metro Inc.,Canada
+IGM.TO,IGM Financial Inc.,Canada
 IAG.TO,iA Financial Corporation Inc.,Canada
-ALA.TO,AltaGas Ltd.,Canada
-ATZ.TO,Aritzia Inc.,Canada
-SAP.TO,Saputo Inc.,Canada
 AGI.TO,Alamos Gold Inc.,Canada
-X.TO,TMX Group Limited,Canada
+SAP.TO,Saputo Inc.,Canada
 CCL-B.TO,CCL Industries Inc.,Canada
+ALA.TO,AltaGas Ltd.,Canada
+X.TO,TMX Group Limited,Canada
 EQX.TO,Equinox Gold Corp.,Canada
+ATZ.TO,Aritzia Inc.,Canada
 BNT,Brookfield Wealth Solutions Ltd.,Bermuda
 BEP-PM.TO,Brookfield Renewable Partners L.P.,Canada
 KEY.TO,Keyera Corp.,Canada
 TIH.TO,Toromont Industries Ltd.,Canada
-ANT,"Anthropic, PBC Class A Common Stock",United States
 GE,GE Aerospace,United States
-ARM,Arm Holdings plc,United Kingdom
 WELL,Welltower Inc.,United States
+ARM,Arm Holdings plc,United Kingdom
 HDB,HDFC Bank Limited,India
 NET,"Cloudflare, Inc.",United States
 IBN,ICICI Bank Limited,India
@@ -1133,258 +1134,254 @@ EPD,Enterprise Products Partners L.P.,United States
 ITUB,Itaú Unibanco Holding S.A.,Brazil
 RSG,"Republic Services, Inc.",United States
 AMX,"América Móvil, S.A.B. de C.V.",Mexico
-APO,"Apollo Global Management, Inc.",United States
 SLB,SLB N.V.,United States
-LNG,"Cheniere Energy, Inc.",United States
+APO,"Apollo Global Management, Inc.",United States
 TRGP,Targa Resources Corp.,United States
+LNG,"Cheniere Energy, Inc.",United States
 DLR,"Digital Realty Trust, Inc.",United States
 PSA,Public Storage,United States
-TEL,TE Connectivity plc,Ireland
 CAH,"Cardinal Health, Inc.",United States
+TEL,TE Connectivity plc,Ireland
 NUE,Nucor Corporation,United States
-NU,Nu Holdings Ltd.,Brazil
 MPLX,MPLX LP,United States
 OKE,"ONEOK, Inc.",United States
+NU,Nu Holdings Ltd.,Brazil
 ETR,Entergy Corporation,United States
-HUM,Humana Inc.,United States
 A,"Agilent Technologies, Inc.",United States
-VMRK,Vivmark Residential,United States
-VYLR,Vylor Inc.,United States
+HUM,Humana Inc.,United States
+VMRK,"AvalonBay Communities, Inc.",United States
 VTR,"Ventas, Inc.",United States
+VYLR,Vylor Inc.,United States
 TEVA,Teva Pharmaceutical Industries Limited,Israel
 UI,Ubiquiti Inc.,United States
 VIK,Viking Holdings Ltd,Bermuda
 FITB,Fifth Third Bancorp,United States
-CTA-PB,"EIDP, Inc.",United States
 NTRA,"Natera, Inc.",United States
-FIX,"Comfort Systems USA, Inc.",United States
+CTA-PB,"EIDP, Inc.",United States
 FMX,"Fomento Económico Mexicano, S.A.B. de C.V.",Mexico
-SE,Sea Limited,Singapore
 ABEV,Ambev S.A.,Brazil
 RKT,"Rocket Companies, Inc.",United States
-AU,AngloGold Ashanti plc,United States
 RBLX,Roblox Corporation,United States
+SE,Sea Limited,Singapore
+AU,AngloGold Ashanti plc,United States
+FIX,"Comfort Systems USA, Inc.",United States
+DHI,"D.R. Horton, Inc.",United States
 OKTA,"Okta, Inc.",United States
 MLM,"Martin Marietta Materials, Inc.",United States
-P,"Everpure, Inc.",United States
-CCL,Carnival Corporation Ltd.,United States
-DHI,"D.R. Horton, Inc.",United States
 CBRE,"CBRE Group, Inc.",United States
-INSM,Insmed Incorporated,United States
+CCL,Carnival Corporation Ltd.,United States
 GEHC,GE HealthCare Technologies Inc.,United States
 VMC,Vulcan Materials Company,United States
-BSBR,Banco Santander (Brasil) S.A.,Brazil
+INSM,Insmed Incorporated,United States
+P,"Everpure, Inc.",United States
 SN,"SharkNinja, Inc.",United States
+BSBR,Banco Santander (Brasil) S.A.,Brazil
 ESLT,Elbit Systems Ltd.,Israel
-ROIV,Roivant Sciences Ltd.,United Kingdom
 ACGL,Arch Capital Group Ltd.,Bermuda
+ROIV,Roivant Sciences Ltd.,United Kingdom
 EXR,Extra Space Storage Inc.,United States
+STLD,"Steel Dynamics, Inc.",United States
 WTW,Willis Towers Watson Public Limited Company,United Kingdom
 RPRX,Royalty Pharma plc,United States
-GFI,Gold Fields Limited,South Africa
 SKYD,Skydance Corporation,United States
 CNC,Centene Corporation,United States
-STLD,"Steel Dynamics, Inc.",United States
-IRM,Iron Mountain Incorporated,United States
+GFI,Gold Fields Limited,South Africa
 AEE,Ameren Corporation,United States
+IRM,Iron Mountain Incorporated,United States
 TDY,Teledyne Technologies Incorporated,United States
-CBRS,Cerebras Systems Inc.,United States
+LH,Labcorp Holdings Inc.,United States
 RJF,"Raymond James Financial, Inc.",United States
 NTRS,Northern Trust Corporation,United States
-LH,Labcorp Holdings Inc.,United States
-EME,"EMCOR Group, Inc.",United States
-MTB,M&T Bank Corporation,United States
 CQP,"Cheniere Energy Partners, L.P.",United States
-FLEX,Flex Ltd.,United States
-ATO,Atmos Energy Corporation,United States
 DGX,Quest Diagnostics Incorporated,United States
-DTE,DTE Energy Company,United States
+MTB,M&T Bank Corporation,United States
+ATO,Atmos Energy Corporation,United States
+EME,"EMCOR Group, Inc.",United States
 CINF,Cincinnati Financial Corporation,United States
+DTE,DTE Energy Company,United States
 WRB,W. R. Berkley Corporation,United States
-DOV,Dover Corporation,United States
 FWONK,Formula One Group,United States
+DOV,Dover Corporation,United States
 BAP,Credicorp Ltd.,Peru
 CNP,"CenterPoint Energy, Inc.",United States
-FE,FirstEnergy Corp.,United States
 DRI,"Darden Restaurants, Inc.",United States
 ATI,ATI Inc.,United States
-AER,AerCap Holdings N.V.,Ireland
+FLEX,Flex Ltd.,United States
 VICI,VICI Properties Inc.,United States
+AER,AerCap Holdings N.V.,Ireland
 EXPD,"Expeditors International of Washington, Inc.",United States
-EC,Ecopetrol S.A.,Colombia
-JBL,Jabil Inc.,United States
 CASY,"Casey's General Stores, Inc.",United States
-ENTG,"Entegris, Inc.",United States
+EC,Ecopetrol S.A.,Colombia
 CPRT,"Copart, Inc.",United States
 WST,"West Pharmaceutical Services, Inc.",United States
-CFG,"Citizens Financial Group, Inc.",United States
+JBL,Jabil Inc.,United States
+STE,STERIS plc,United States
+IOT,Samsara Inc.,United States
 BRO,"Brown & Brown, Inc.",United States
+CFG,"Citizens Financial Group, Inc.",United States
+EIX,Edison International,United States
+INCY,Incyte Corporation,United States
+KOF,"Coca-Cola FEMSA, S.A.B. de C.V.",Mexico
+ENTG,"Entegris, Inc.",United States
 ARXS,"Arxis, Inc.",United States
-SBAC,SBA Communications Corporation,United States
-AS,"Amer Sports, Inc.",Finland
-SBS,Companhia de Saneamento Básico do Estado de São Paulo - SABESP,Brazil
-SSNC,"SS&C Technologies Holdings, Inc.",United States
-J,Jacobs Solutions Inc.,United States
-RIVN,"Rivian Automotive, Inc.",United States
-LYB,LyondellBasell Industries N.V.,Netherlands
+PHM,"PulteGroup, Inc.",United States
+MKL,Markel Group Inc.,United States
+HUBB,Hubbell Incorporated,United States
+PFG,"Principal Financial Group, Inc.",United States
+FCNCA,"First Citizens BancShares, Inc.",United States
+CDW,CDW Corporation,United States
+WSM,"Williams-Sonoma, Inc.",United States
+RGLD,"Royal Gold, Inc.",United States
+FFIV,"F5, Inc.",United States
+THC,Tenet Healthcare Corporation,United States
+GH,"Guardant Health, Inc.",United States
+U,Unity Software Inc.,United States
 BG,Bunge Global SA,United States
-BEN,Franklin Templeton Inc.,United States
-H,Hyatt Hotels Corporation,United States
-ESS,"Essex Property Trust, Inc.",United States
-ROL,"Rollins, Inc.",United States
-PFGC,Performance Food Group Company,United States
-CF,"CF Industries Holdings, Inc.",United States
-HST,"Host Hotels & Resorts, Inc.",United States
-MEDP,"Medpace Holdings, Inc.",United States
-IEX,IDEX Corporation,United States
-WES,"Western Midstream Partners, LP",United States
-NBIX,"Neurocrine Biosciences, Inc.",United States
-RGA,"Reinsurance Group of America, Incorporated",United States
-RVTY,"Revvity, Inc.",United States
-TLN,Talen Energy Corporation,United States
-KSPI,Joint Stock Company Kaspi.kz,Kazakhstan
 CRL,"Charles River Laboratories International, Inc.",United States
-LDOS,"Leidos Holdings, Inc.",United States
-CHRW,"C.H. Robinson Worldwide, Inc.",United States
-PAA,"Plains All American Pipeline, L.P.",United States
+MTSI,"MACOM Technology Solutions Holdings, Inc.",United States
+IEX,IDEX Corporation,United States
 GPC,Genuine Parts Company,United States
-KIM,Kimco Realty Corporation,United States
+LDOS,"Leidos Holdings, Inc.",United States
 EXEL,"Exelixis, Inc.",United States
+CHRW,"C.H. Robinson Worldwide, Inc.",United States
+KSPI,Joint Stock Company Kaspi.kz,Kazakhstan
+PAA,"Plains All American Pipeline, L.P.",United States
 MAS,Masco Corporation,United States
 TYL,"Tyler Technologies, Inc.",United States
-ULS,UL Solutions Inc.,United States
-RBC,RBC Bearings Incorporated,United States
+KIM,Kimco Realty Corporation,United States
 JLL,Jones Lang LaSalle Incorporated,United States
+ULS,UL Solutions Inc.,United States
+TLN,Talen Energy Corporation,United States
+DOCU,"DocuSign, Inc.",United States
 EWBC,"East West Bancorp, Inc.",United States
-TSEM,Tower Semiconductor Ltd.,Israel
-WCC,"WESCO International, Inc.",United States
+RBC,RBC Bearings Incorporated,United States
 CSL,Carlisle Companies Incorporated,United States
-IONQ,"IonQ, Inc.",United States
-CRS,Carpenter Technology Corporation,United States
-INVH,Invitation Homes Inc.,United States
 ICLR,ICON Public Limited Company,Ireland
-LAMR,Lamar Advertising Company,United States
-SAIL,"SailPoint, Inc.",United States
+INVH,Invitation Homes Inc.,United States
 CACI,CACI International Inc,United States
+LAMR,Lamar Advertising Company,United States
 GKOS,Glaukos Corporation,United States
+WCC,"WESCO International, Inc.",United States
 CLH,"Clean Harbors, Inc.",United States
+AIZ,"Assurant, Inc.",United States
 DINO,HF Sinclair Corporation,United States
 EG,"Everest Group, Ltd.",Bermuda
-CRBG,"Corebridge Financial, Inc.",United States
-AIZ,"Assurant, Inc.",United States
-APA,APA Corporation,United States
 NTSK,"Netskope, Inc.",United States
+CRBG,"Corebridge Financial, Inc.",United States
+APA,APA Corporation,United States
 WPC,W. P. Carey Inc.,United States
-SGI,Somnigroup International Inc.,United States
-WY,Weyerhaeuser Company,United States
-CX,"CEMEX, S.A.B. de C.V.",Mexico
-MANH,"Manhattan Associates, Inc.",United States
-FROG,JFrog Ltd.,United States
+CRS,Carpenter Technology Corporation,United States
+TSEM,Tower Semiconductor Ltd.,Israel
 TKO,"TKO Group Holdings, Inc.",United States
-COKE,"Coca-Cola Consolidated, Inc.",United States
-MAIR,Madison Air Solutions Corporation,United States
-PS,Pershing Square Inc.,United States
-CG,The Carlyle Group Inc.,United States
-TRU,TransUnion,United States
-LECO,"Lincoln Electric Holdings, Inc.",United States
-SUI,"Sun Communities, Inc.",United States
-BSAC,Banco Santander-Chile,Chile
-SOLV,Solventum Corporation,United States
-BURL,"Burlington Stores, Inc.",United States
+SAIL,"SailPoint, Inc.",United States
+FROG,JFrog Ltd.,United States
+SGI,Somnigroup International Inc.,United States
+MANH,"Manhattan Associates, Inc.",United States
+CX,"CEMEX, S.A.B. de C.V.",Mexico
 OHI,"Omega Healthcare Investors, Inc.",United States
-EQH,"Equitable Holdings, Inc.",United States
+COKE,"Coca-Cola Consolidated, Inc.",United States
+TRU,TransUnion,United States
+SOLV,Solventum Corporation,United States
+LECO,"Lincoln Electric Holdings, Inc.",United States
+MAIR,Madison Air Solutions Corporation,United States
+BSAC,Banco Santander-Chile,Chile
+WY,Weyerhaeuser Company,United States
+SUI,"Sun Communities, Inc.",United States
 ERIE,Erie Indemnity Company,United States
-DOCU,"DocuSign, Inc.",United States
-FICO,Fair Isaac Corporation,United States
-TXT,Textron Inc.,United States
-DOC,"Healthpeak Properties, Inc.",United States
+PS,Pershing Square Inc.,United States
 AHR,"American Healthcare REIT, Inc.",United States
-PAG,"Penske Automotive Group, Inc.",United States
-AVY,Avery Dennison Corporation,United States
-LTM,LATAM Airlines Group S.A.,Chile
-EMBJ,Embraer S.A.,Brazil
+IONQ,"IonQ, Inc.",United States
 BF-B,Brown-Forman Corporation,United States
+EQH,"Equitable Holdings, Inc.",United States
+DOC,"Healthpeak Properties, Inc.",United States
+CG,The Carlyle Group Inc.,United States
+BURL,"Burlington Stores, Inc.",United States
+TXT,Textron Inc.,United States
+AVY,Avery Dennison Corporation,United States
+PAG,"Penske Automotive Group, Inc.",United States
+FICO,Fair Isaac Corporation,United States
 NLY,"Annaly Capital Management, Inc.",United States
-GNRC,Generac Holdings Inc.,United States
-ARCC,Ares Capital Corporation,United States
-RPM,RPM International Inc.,United States
-SQM,Sociedad Química y Minera de Chile S.A.,Chile
 REG,Regency Centers Corporation,United States
-PAC,"Grupo Aeroportuario del Pacífico, S.A.B. de C.V.",Mexico
-ELAN,Elanco Animal Health Incorporated,United States
-CHYM,"Chime Financial, Inc.",United States
-MAA,"Mid-America Apartment Communities, Inc.",United States
-W,Wayfair Inc.,United States
-TIGO,Millicom International Cellular S.A.,Luxembourg
-CART,Maplebear Inc.,United States
-WTRG,"Essential Utilities, Inc.",United States
+SQM,Sociedad Química y Minera de Chile S.A.,Chile
+LTM,LATAM Airlines Group S.A.,Chile
 BTSG,"BrightSpring Health Services, Inc.",United States
+RPM,RPM International Inc.,United States
+EMBJ,Embraer S.A.,Brazil
+ELAN,Elanco Animal Health Incorporated,United States
+ARCC,Ares Capital Corporation,United States
+PAC,"Grupo Aeroportuario del Pacífico, S.A.B. de C.V.",Mexico
+MAA,"Mid-America Apartment Communities, Inc.",United States
+WTRG,"Essential Utilities, Inc.",United States
 CCK,"Crown Holdings, Inc.",United States
-CR,Crane Company,United States
-TOL,"Toll Brothers, Inc.",United States
-RNR,RenaissanceRe Holdings Ltd.,Bermuda
-WSO,"Watsco, Inc.",United States
+CHYM,"Chime Financial, Inc.",United States
+TIGO,Millicom International Cellular S.A.,Luxembourg
 EHC,Encompass Health Corporation,United States
+W,Wayfair Inc.,United States
+GNRC,Generac Holdings Inc.,United States
+TOL,"Toll Brothers, Inc.",United States
+CART,Maplebear Inc.,United States
+RNR,RenaissanceRe Holdings Ltd.,Bermuda
+CR,Crane Company,United States
 NTNX,"Nutanix, Inc.",United States
-IVZ,Invesco Ltd.,United States
-FN,Fabrinet,Cayman Islands
-CNA,CNA Financial Corporation,United States
-SEIC,SEI Investments Company,United States
 YPF,YPF Sociedad Anónima,Argentina
-RDY,Dr. Reddy's Laboratories Limited,India
+WSO,"Watsco, Inc.",United States
+CNA,CNA Financial Corporation,United States
 AFG,"American Financial Group, Inc.",United States
-UNM,Unum Group,United States
+SEIC,SEI Investments Company,United States
+IVZ,Invesco Ltd.,United States
+PNW,Pinnacle West Capital Corporation,United States
 PEN,"Penumbra, Inc.",United States
 QXO,"QXO, Inc.",United States
-PNW,Pinnacle West Capital Corporation,United States
+RDY,Dr. Reddy's Laboratories Limited,India
 DTM,"DT Midstream, Inc.",United States
+UNM,Unum Group,United States
 TRMB,Trimble Inc.,United States
-GWRE,"Guidewire Software, Inc.",United States
 WTS,"Watts Water Technologies, Inc.",United States
-FLUT,Flutter Entertainment plc,United States
-ELS,"Equity LifeStyle Properties, Inc.",United States
 HII,"Huntington Ingalls Industries, Inc.",United States
+ELS,"Equity LifeStyle Properties, Inc.",United States
+GDDY,GoDaddy Inc.,United States
+FLUT,Flutter Entertainment plc,United States
+BAH,Booz Allen Hamilton Holding Corporation,United States
+JKHY,"Jack Henry & Associates, Inc.",United States
 PCOR,"Procore Technologies, Inc.",United States
 BWXT,"BWX Technologies, Inc.",United States
-JKHY,"Jack Henry & Associates, Inc.",United States
-GDDY,GoDaddy Inc.,United States
-INIO,Innio N.V.,Germany
 AMH,American Homes 4 Rent,United States
-FIVE,"Five Below, Inc.",United States
-UDR,"UDR, Inc.",United States
-RRC,Range Resources Corporation,United States
-GGG,Graco Inc.,United States
 IT,"Gartner, Inc.",United States
-BAH,Booz Allen Hamilton Holding Corporation,United States
-GL,Globe Life Inc.,United States
-AR,Antero Resources Corporation,United States
-R,"Ryder System, Inc.",United States
-NXT,Nextpower Inc.,United States
-EVR,Evercore Inc.,United States
-NYT,The New York Times Company,United States
-TECH,Bio-Techne Corporation,United States
-FNF,"Fidelity National Financial, Inc.",United States
+UDR,"UDR, Inc.",United States
 FDS,FactSet Research Systems Inc.,United States
+FNF,"Fidelity National Financial, Inc.",United States
+GGG,Graco Inc.,United States
+NYT,The New York Times Company,United States
+GL,Globe Life Inc.,United States
+FIVE,"Five Below, Inc.",United States
+PAYC,"Paycom Software, Inc.",United States
+FN,Fabrinet,Cayman Islands
+R,"Ryder System, Inc.",United States
+GWRE,"Guidewire Software, Inc.",United States
+RRC,Range Resources Corporation,United States
+TECH,Bio-Techne Corporation,United States
+SOLS,"Solstice Advanced Materials, Inc.",United States
+PNR,Pentair plc,United Kingdom
+EVR,Evercore Inc.,United States
+SIRI,Sirius XM Holdings Inc.,United States
+HALO,"Halozyme Therapeutics, Inc.",United States
+ENSG,"The Ensign Group, Inc.",United States
 GRAB,Grab Holdings Limited,Singapore
 SUZ,Suzano S.A.,Brazil
-RRX,Regal Rexnord Corporation,United States
-PNR,Pentair plc,United Kingdom
-SOLS,"Solstice Advanced Materials, Inc.",United States
-SIRI,Sirius XM Holdings Inc.,United States
-PAYC,"Paycom Software, Inc.",United States
-LTH,"Life Time Group Holdings, Inc.",United States
-HZN,Bright Horizon Energy Corporation,United States
-FLS,Flowserve Corporation,United States
-MOG-A,Moog Inc.,United States
-RGEN,Repligen Corporation,United States
-HALO,"Halozyme Therapeutics, Inc.",United States
-ALLY,Ally Financial Inc.,United States
 MOH,"Molina Healthcare, Inc.",United States
-ENSG,"The Ensign Group, Inc.",United States
+AR,Antero Resources Corporation,United States
+INIO,Innio N.V.,Germany
 TLK,Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk,Indonesia
-ENLT,Enlight Renewable Energy Ltd,Israel
-GLPI,"Gaming and Leisure Properties, Inc.",United States
-UHAL,U-Haul Holding Company,United States
-NVMI,Nova Ltd.,Israel
-ALSN,"Allison Transmission Holdings, Inc.",United States
+NXT,Nextpower Inc.,United States
+LTH,"Life Time Group Holdings, Inc.",United States
+S,"SentinelOne, Inc.",United States
+ACM,AECOM,United States
+RGEN,Repligen Corporation,United States
+HZN,Bright Horizon Energy Corporation,United States
+ALLY,Ally Financial Inc.,United States
 PRAX,"Praxis Precision Medicines, Inc.",United States
+RRX,Regal Rexnord Corporation,United States
+FLS,Flowserve Corporation,United States
+ALSN,"Allison Transmission Holdings, Inc.",United States
+ENLT,Enlight Renewable Energy Ltd,Israel
+MOG-A,Moog Inc.,United States
