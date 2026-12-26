@@ -708,6 +708,7 @@ BHP.AX,BHP Group Limited,Australia
 SAN.L,Santander UK plc,United Kingdom
 9766.T,Konami Group Corporation,Japan
 ANTO.L,Antofagasta plc,United Kingdom
+III.L,3i Group Ord,United Kingdom
 SUNB,"Sunbelt Rentals Holdings, Inc.",United States
 BT-A.L,BT Group plc,United Kingdom
 A5G.IR,AIB Group plc,Ireland
@@ -825,53 +826,6 @@ JMT.LS,"Jerónimo Martins, SGPS, S.A.",Portugal
 4568.T,"Daiichi Sankyo Company, Limited",Japan
 5108.T,Bridgestone Corporation,Japan
 6902.T,DENSO Corporation,Japan
-3382.T,"Seven & i Holdings Co., Ltd.",Japan
-4901.T,FUJIFILM Holdings Corporation,Japan
-8802.T,"Mitsubishi Estate Co., Ltd.",Japan
-6762.T,TDK Corporation,Japan
-6146.T,Disco Corporation,Japan
-4503.T,Astellas Pharma Inc.,Japan
-5802.T,"Sumitomo Electric Industries, Ltd.",Japan
-7832.T,BANDAI NAMCO Holdings Inc.,Japan
-9020.T,East Japan Railway Company,Japan
-6723.T,Renesas Electronics Corporation,Japan
-8309.T,"Sumitomo Mitsui Trust Group, Inc.",Japan
-8801.T,"Mitsui Fudosan Co., Ltd.",Japan
-7269.T,Suzuki Motor Corporation,Japan
-8308.T,"Resona Holdings, Inc.",Japan
-9022.T,Central Japan Railway Company,Japan
-4307.T,"Nomura Research Institute, Ltd.",Japan
-8604.T,"Nomura Holdings, Inc.",Japan
-4543.T,Terumo Corporation,Japan
-6273.T,SMC Corporation,Japan
-2802.T,"Ajinomoto Co., Inc.",Japan
-5803.T,Fujikura Ltd.,Japan
-1605.T,Inpex Corporation,Japan
-4452.T,Kao Corporation,Japan
-6971.T,Kyocera Corporation,Japan
-5401.T,Nippon Steel Corporation,Japan
-4689.T,LY Corporation,Japan
-4612.T,"Nippon Paint Holdings Co., Ltd.",Japan
-8830.T,"Sumitomo Realty & Development Co., Ltd.",Japan
-6920.T,Lasertec Corporation,Japan
-8267.T,"Aeon Co., Ltd.",Japan
-5020.T,"ENEOS Holdings, Inc.",Japan
-9503.T,"The Kansai Electric Power Company, Incorporated",Japan
-4062.T,"Ibiden Co.,Ltd.",Japan
-9735.T,"SECOM CO., LTD.",Japan
-4684.T,"OBIC Co.,Ltd.",Japan
-1925.T,"Daiwa House Industry Co., Ltd.",Japan
-6326.T,Kubota Corporation,Japan
-7013.T,IHI Corporation,Japan
-4507.T,"Shionogi & Co., Ltd.",Japan
-9101.T,Nippon Yusen Kabushiki Kaisha,Japan
-7936.T,ASICS Corporation,Japan
-3659.T,"NEXON Co., Ltd.",Japan
-4004.T,Resonac Holdings Corporation,Japan
-4091.T,Nippon Sanso Holdings Corporation,Japan
-2502.T,"Asahi Group Holdings, Ltd.",Japan
-1802.T,Obayashi Corporation,Japan
-7453.T,"Ryohin Keikaku Co., Ltd.",Japan
 9104.T,"Mitsui O.S.K. Lines, Ltd.",Japan
 8601.T,Daiwa Securities Group Inc.,Japan
 6988.T,Nitto Denko Corporation,Japan
@@ -888,14 +842,14 @@ JMT.LS,"Jerónimo Martins, SGPS, S.A.",Portugal
 1928.T,"Sekisui House, Ltd.",Japan
 3402.T,"Toray Industries, Inc.",Japan
 1801.T,Taisei Corporation,Japan
-9502.T,"Chubu Electric Power Company, Incorporated",Japan
 7270.T,Subaru Corporation,Japan
+9502.T,"Chubu Electric Power Company, Incorporated",Japan
 9697.T,"Capcom Co., Ltd.",Japan
 7181.T,"Japan Post Insurance Co., Ltd.",Japan
 9107.T,"Kawasaki Kisen Kaisha, Ltd.",Japan
 9435.T,"Hikari Tsushin, Inc.",Japan
-9843.T,"Nitori Holdings Co., Ltd.",Japan
 8593.T,Mitsubishi HC Capital Inc.,Japan
+9843.T,"Nitori Holdings Co., Ltd.",Japan
 7550.T,"Zensho Holdings Co., Ltd.",Japan
 6504.T,"Fuji Electric Co., Ltd.",Japan
 8113.T,Unicharm Corporation,Japan
@@ -1049,43 +1003,6 @@ F34.SI,Wilmar International Limited,Singapore
 G07.SI,Great Eastern Holdings Limited,Singapore
 BN4.SI,Keppel Ltd.,Singapore
 2454.TW,MediaTek Inc.,Taiwan
-2317.TW,"Hon Hai Precision Industry Co., Ltd.",Taiwan
-2308.TW,"Delta Electronics, Inc.",Taiwan
-3711.TW,"ASE Technology Holding Co., Ltd.",Taiwan
-2881.TW,"Fubon Financial Holding Co., Ltd.",Taiwan
-1303.TW,Nan Ya Plastics Corporation,Taiwan
-2882.TW,"Cathay Financial Holding Co., Ltd.",Taiwan
-2412.TW,"Chunghwa Telecom Co., Ltd.",Taiwan
-2382.TW,Quanta Computer Inc.,Taiwan
-2383.TW,"Elite Material Co., Ltd.",Taiwan
-2891.TW,"CTBC Financial Holding Co., Ltd.",Taiwan
-2303.TW,United Microelectronics Corporation,Taiwan
-6669.TW,Wiwynn Corporation,Taiwan
-2408.TW,Nanya Technology Corporation,Taiwan
-3037.TW,Unimicron Technology Corp.,Taiwan
-3017.TW,"Asia Vital Components Co., Ltd.",Taiwan
-2345.TW,Accton Technology Corporation,Taiwan
-3443.TW,Global Unichip Corp.,Taiwan
-2887.TW,"TS Financial Holding Co., Ltd.",Taiwan
-2885.TW,"Yuanta Financial Holding Co., Ltd.",Taiwan
-6505.TW,Formosa Petrochemical Corporation,Taiwan
-3653.TW,"Jentech Precision Industrial Co., Ltd",Taiwan
-2395.TW,"Advantech Co., Ltd.",Taiwan
-2327.TW,Yageo Corporation,Taiwan
-2884.TW,"E.SUN Financial Holding Company, Ltd.",Taiwan
-2886.TW,"Mega Financial Holding Co., Ltd.",Taiwan
-6446.TW,PharmaEssentia Corporation,Taiwan
-2357.TW,ASUSTeK Computer Inc.,Taiwan
-2002A.TW,China Steel Corporation,Taiwan
-2603.TW,Evergreen Marine Corporation (Taiwan) Ltd.,Taiwan
-2059.TW,"King Slide Works Co., Ltd.",Taiwan
-2880.TW,"Hua Nan Financial Holdings Co., Ltd.",Taiwan
-3008.TW,"Largan Precision Co., Ltd.",Taiwan
-3231.TW,Wistron Corporation,Taiwan
-2890.TW,SinoPac Financial Holdings Company Limited,Taiwan
-2301.TW,Lite-On Technology Corporation,Taiwan
-2883.TW,"KGI Financial Holding Co., Ltd.",Taiwan
-2892.TW,"First Financial Holding Co., Ltd.",Taiwan
 2344.TW,Winbond Electronics Corporation,Taiwan
 7769.TW,"Hon. Precision, Inc.",Taiwan
 1216.TW,Uni-President Enterprises Corp.,Taiwan
@@ -1288,50 +1205,6 @@ CASY,"Casey's General Stores, Inc.",United States
 DTE,DTE Energy Company,United States
 FWONK,Formula One Group,United States
 ATO,Atmos Energy Corporation,United States
-NTRS,Northern Trust Corporation,United States
-WRB,W. R. Berkley Corporation,United States
-BAP,Credicorp Ltd.,Peru
-CINF,Cincinnati Financial Corporation,United States
-DRI,"Darden Restaurants, Inc.",United States
-MTB,M&T Bank Corporation,United States
-CNP,"CenterPoint Energy, Inc.",United States
-AER,AerCap Holdings N.V.,Ireland
-FE,FirstEnergy Corp.,United States
-WST,"West Pharmaceutical Services, Inc.",United States
-VICI,VICI Properties Inc.,United States
-LSCC,Lattice Semiconductor Corporation,United States
-EXPD,"Expeditors International of Washington, Inc.",United States
-DOV,Dover Corporation,United States
-FFIV,"F5, Inc.",United States
-EC,Ecopetrol S.A.,Colombia
-EIX,Edison International,United States
-THC,Tenet Healthcare Corporation,United States
-BRO,"Brown & Brown, Inc.",United States
-STE,STERIS plc,United States
-ARXS,"Arxis, Inc.",United States
-GH,"Guardant Health, Inc.",United States
-U,Unity Software Inc.,United States
-HUBB,Hubbell Incorporated,United States
-CDW,CDW Corporation,United States
-CFG,"Citizens Financial Group, Inc.",United States
-INCY,Incyte Corporation,United States
-MKL,Markel Group Inc.,United States
-BR,"Broadridge Financial Solutions, Inc.",United States
-RDDT,"Reddit, Inc.",United States
-WWD,"Woodward, Inc.",United States
-FCNCA,"First Citizens BancShares, Inc.",United States
-ENTG,"Entegris, Inc.",United States
-RGLD,"Royal Gold, Inc.",United States
-L,Loews Corporation,United States
-PFG,"Principal Financial Group, Inc.",United States
-GFS,GLOBALFOUNDRIES Inc.,United States
-PHM,"PulteGroup, Inc.",United States
-RS,"Reliance, Inc.",United States
-NI,NiSource Inc.,United States
-PKG,Packaging Corporation of America,United States
-WSM,"Williams-Sonoma, Inc.",United States
-ITT,ITT Inc.,United States
-SW,Smurfit Westrock Plc,Ireland
 FTAI,FTAI Aviation Ltd.,United States
 VIV,Telefônica Brasil S.A.,Brazil
 SBAC,SBA Communications Corporation,United States
@@ -1385,3 +1258,133 @@ HST,"Host Hotels & Resorts, Inc.",United States
 ULS,UL Solutions Inc.,United States
 CRS,Carpenter Technology Corporation,United States
 INVH,Invitation Homes Inc.,United States
+RGA,"Reinsurance Group of America, Incorporated",United States
+TYL,"Tyler Technologies, Inc.",United States
+JLL,Jones Lang LaSalle Incorporated,United States
+MAIR,Madison Air Solutions Corporation,United States
+CF,"CF Industries Holdings, Inc.",United States
+ICLR,ICON Public Limited Company,Ireland
+SAIL,"SailPoint, Inc.",United States
+BEN,Franklin Templeton Inc.,United States
+EWBC,"East West Bancorp, Inc.",United States
+CACI,CACI International Inc,United States
+WCC,"WESCO International, Inc.",United States
+LAMR,Lamar Advertising Company,United States
+CSL,Carlisle Companies Incorporated,United States
+AHR,"American Healthcare REIT, Inc.",United States
+SOLV,Solventum Corporation,United States
+CLH,"Clean Harbors, Inc.",United States
+WPC,W. P. Carey Inc.,United States
+LYB,LyondellBasell Industries N.V.,Netherlands
+PS,Pershing Square Inc.,United States
+TSEM,Tower Semiconductor Ltd.,Israel
+COKE,"Coca-Cola Consolidated, Inc.",United States
+OHI,"Omega Healthcare Investors, Inc.",United States
+AIZ,"Assurant, Inc.",United States
+DOCU,"DocuSign, Inc.",United States
+MAS,Masco Corporation,United States
+DINO,HF Sinclair Corporation,United States
+EG,"Everest Group, Ltd.",Bermuda
+SUI,"Sun Communities, Inc.",United States
+YPF,YPF Sociedad Anónima,Argentina
+TIGO,Millicom International Cellular S.A.,Luxembourg
+LTM,LATAM Airlines Group S.A.,Chile
+BSAC,Banco Santander-Chile,Chile
+FROG,JFrog Ltd.,United States
+EMBJ,Embraer S.A.,Brazil
+DOC,"Healthpeak Properties, Inc.",United States
+CRBG,"Corebridge Financial, Inc.",United States
+IONQ,"IonQ, Inc.",United States
+NLY,"Annaly Capital Management, Inc.",United States
+MAA,"Mid-America Apartment Communities, Inc.",United States
+LECO,"Lincoln Electric Holdings, Inc.",United States
+GNRC,Generac Holdings Inc.,United States
+PAG,"Penske Automotive Group, Inc.",United States
+APA,APA Corporation,United States
+SQM,Sociedad Química y Minera de Chile S.A.,Chile
+TXT,Textron Inc.,United States
+WY,Weyerhaeuser Company,United States
+TRU,TransUnion,United States
+BTSG,"BrightSpring Health Services, Inc.",United States
+NTNX,"Nutanix, Inc.",United States
+EQH,"Equitable Holdings, Inc.",United States
+FICO,Fair Isaac Corporation,United States
+SGI,Somnigroup International Inc.,United States
+BURL,"Burlington Stores, Inc.",United States
+REG,Regency Centers Corporation,United States
+ELAN,Elanco Animal Health Incorporated,United States
+CR,Crane Company,United States
+MANH,"Manhattan Associates, Inc.",United States
+WTRG,"Essential Utilities, Inc.",United States
+CART,Maplebear Inc.,United States
+TRMB,Trimble Inc.,United States
+RNR,RenaissanceRe Holdings Ltd.,Bermuda
+PAC,"Grupo Aeroportuario del Pacífico, S.A.B. de C.V.",Mexico
+AVY,Avery Dennison Corporation,United States
+ERIE,Erie Indemnity Company,United States
+W,Wayfair Inc.,United States
+ARCC,Ares Capital Corporation,United States
+CX,"CEMEX, S.A.B. de C.V.",Mexico
+CCK,"Crown Holdings, Inc.",United States
+BF-B,Brown-Forman Corporation,United States
+CG,The Carlyle Group Inc.,United States
+RPM,RPM International Inc.,United States
+CHYM,"Chime Financial, Inc.",United States
+KEP,Korea Electric Power Corporation,South Korea
+DTM,"DT Midstream, Inc.",United States
+BWXT,"BWX Technologies, Inc.",United States
+PEN,"Penumbra, Inc.",United States
+FLUT,Flutter Entertainment plc,United States
+BAH,Booz Allen Hamilton Holding Corporation,United States
+HII,"Huntington Ingalls Industries, Inc.",United States
+NYT,The New York Times Company,United States
+CNA,CNA Financial Corporation,United States
+EHC,Encompass Health Corporation,United States
+FN,Fabrinet,Cayman Islands
+IVZ,Invesco Ltd.,United States
+ELS,"Equity LifeStyle Properties, Inc.",United States
+UDR,"UDR, Inc.",United States
+AMH,American Homes 4 Rent,United States
+RDY,Dr. Reddy's Laboratories Limited,India
+LII,Lennox International Inc.,United States
+AFG,"American Financial Group, Inc.",United States
+PNW,Pinnacle West Capital Corporation,United States
+UNM,Unum Group,United States
+S,"SentinelOne, Inc.",United States
+INIO,Innio N.V.,Germany
+GDDY,GoDaddy Inc.,United States
+MOH,"Molina Healthcare, Inc.",United States
+SEIC,SEI Investments Company,United States
+WTS,"Watts Water Technologies, Inc.",United States
+TOL,"Toll Brothers, Inc.",United States
+HALO,"Halozyme Therapeutics, Inc.",United States
+ENSG,"The Ensign Group, Inc.",United States
+RGEN,Repligen Corporation,United States
+FNF,"Fidelity National Financial, Inc.",United States
+WSO,"Watsco, Inc.",United States
+ALLY,Ally Financial Inc.,United States
+RRX,Regal Rexnord Corporation,United States
+TLK,Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk,Indonesia
+UHS,"Universal Health Services, Inc.",United States
+GGG,Graco Inc.,United States
+MOG-A,Moog Inc.,United States
+SIRI,Sirius XM Holdings Inc.,United States
+ENLT,Enlight Renewable Energy Ltd,Israel
+SOLS,"Solstice Advanced Materials, Inc.",United States
+NXT,Nextpower Inc.,United States
+ALKS,Alkermes plc,Ireland
+QXO,"QXO, Inc.",United States
+PCOR,"Procore Technologies, Inc.",United States
+RRC,Range Resources Corporation,United States
+GRAB,Grab Holdings Limited,Singapore
+PAYC,"Paycom Software, Inc.",United States
+JKHY,"Jack Henry & Associates, Inc.",United States
+IT,"Gartner, Inc.",United States
+GWRE,"Guidewire Software, Inc.",United States
+GLPI,"Gaming and Leisure Properties, Inc.",United States
+FDS,FactSet Research Systems Inc.,United States
+EGP,"EastGroup Properties, Inc.",United States
+GL,Globe Life Inc.,United States
+AIT,"Applied Industrial Technologies, Inc.",United States
+FLS,Flowserve Corporation,United States
+LLYVK,"Liberty Live Holdings, Inc.",United States
